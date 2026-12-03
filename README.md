@@ -21,5 +21,7 @@ Switch on the supply and set the autotransformer to 110 V.
 Close switch S1 and take five sets of observation for different rheostat settings such that the reading of I1, I2 and I3 in each set is appreciably different to create unbalanced loading condition. The current should not exceed the limits in each arm.
 
 
+OUTPUT:
+<img width="2550" height="3300" alt="EXP 2_page-0001" src="https://github.com/user-attachments/assets/9c793380-5b97-4fef-ae4c-277b43df0985" />
 
 LINK: https://asnm-iitkgp.vlabs.ac.in/exp/three-phase-power-measurement/index.html
